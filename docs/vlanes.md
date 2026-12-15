@@ -1,1 +1,1 @@
-# VLAN 20 - Departamento Comercial.
+# VLAN 20 - Ventas (Departamento Comercial / Ventas Nacionales)
