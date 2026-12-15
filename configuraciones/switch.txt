@@ -1,0 +1,9 @@
+hostname SW-CORE
+vlan 10
+ name Administracion
+vlan 20
+ name Ventas
+vlan 30
+ name Soporte
+interface g0/1
+ switchport mode trunk
